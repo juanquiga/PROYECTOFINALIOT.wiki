@@ -352,7 +352,3 @@ Conclusiones:
   ○ Troubleshooting.
 • Se documentó técnicamente todo el proceso y los problemas encontrados.
 
-Compromisos:
-• Entregar documentación final.
-• Organizar evidencias.
-• Preparar sustentación académica.
