@@ -6,13 +6,13 @@ La solución propuesta fue diseñada utilizando una arquitectura distribuida
 basada en Internet de las Cosas, permitiendo adquisición, procesamiento,
 almacenamiento y visualización de datos ambientales en tiempo real.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ARQUITECTURA GENERAL DEL SISTEMA
 
 El sistema está compuesto por tres niveles principales:
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 NIVEL 1 — DISPOSITIVO IoT
 
@@ -35,7 +35,7 @@ Variables monitoreadas:
 • Presión atmosférica.
 • Gases contaminantes.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 NIVEL 2 — GATEWAY IoT
 
@@ -53,7 +53,7 @@ Funciones principales:
 
 La Raspberry Pi fue operada completamente mediante terminal Linux y acceso SSH.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 NIVEL 3 — PLATAFORMA IoT GLOBAL
 
@@ -65,7 +65,7 @@ Funciones:
 • Gestión de alertas globales.
 • Análisis remoto de datos ambientales.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 COMUNICACIÓN MQTT
 
@@ -81,7 +81,7 @@ Flujo de comunicación:
 
 ESP32 → Mosquitto → Raspberry Pi → Plataforma IoT
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ALMACENAMIENTO LOCAL
 
@@ -96,7 +96,7 @@ Ventajas de SQLite:
 • Almacenamiento histórico.
 • Consultas rápidas.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 LÓGICA DE FUSIÓN DE SEÑALES
 
@@ -116,7 +116,7 @@ Niveles de alerta definidos:
 • Alto.
 • Crítico.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ALARMAS “IN SITU”
 
@@ -127,7 +127,7 @@ El sistema incorpora:
 • Visualización local de variables.
 • Activación automática ante riesgo crítico.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 SERVIDOR WEB LOCAL
 
@@ -140,7 +140,7 @@ Funciones:
 • Estado del sistema.
 • Acceso desde navegador web.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 INTEGRACIÓN CON INTELIGENCIA ARTIFICIAL
 
@@ -157,7 +157,7 @@ Herramientas consideradas:
 • Gemini.
 • Claude.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 SEGURIDAD DEL SISTEMA
 
