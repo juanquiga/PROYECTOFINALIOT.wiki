@@ -1,18 +1,16 @@
-╔══════════════════════════════════════════════════════════════════════════════╗
-║                   SISTEMA IoT DE MONITOREO DE CALIDAD DEL AIRE             ║
-║                               SABANA CENTRO                                ║
-║                     Challenge #3 — Internet de las Cosas                   ║
-║                    Universidad de La Sabana · 2026-1                       ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║ Integrantes:                                                               ║
-║ • Juan Quitian                                                             ║
-║ • Nikol Carrillo                                                           ║
-╚══════════════════════════════════════════════════════════════════════════════╝
+
+                   SISTEMA IoT DE MONITOREO DE CALIDAD DEL AIRE             
+                               SABANA CENTRO                                
+                     Challenge #3 — Internet de las Cosas                   
+                    Universidad de La Sabana · 2026-1                       
+ Integrantes:                                                               
+ • Juan Quitian                                                             
+ • Nikol Carrillo                                                           
 
 
-╔══════════════════════════════════════════════════════════════════════════════╗
-║ 1. RESUMEN GENERAL                                                         ║
-╚══════════════════════════════════════════════════════════════════════════════╝
+
+ 1. RESUMEN GENERAL                                                        
+
 
 El proyecto desarrollado consiste en un sistema IoT distribuido para el
 monitoreo de calidad del aire en la región Sabana Centro, utilizando
