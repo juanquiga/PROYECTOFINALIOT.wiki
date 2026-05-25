@@ -1,50 +1,117 @@
 
-                   SISTEMA IoT DE MONITOREO DE CALIDAD DEL AIRE             
-                               SABANA CENTRO                                
-                     Challenge #3 — Internet de las Cosas                   
-                    Universidad de La Sabana · 2026-1                       
- Integrantes:                                                               
- • Juan Quitian                                                             
- • Nikol Carrillo                                                           
+ SECCIÓN 1. RESUMEN GENERAL, MOTIVACIÓN, JUSTIFICACIÓN Y ESTRUCTURA       
+ DE LA DOCUMENTACIÓN                                                      
+
+
+El presente proyecto corresponde al desarrollo de una solución basada en
+Internet de las Cosas orientada al monitoreo inteligente de calidad del aire
+en la región Sabana Centro, Cundinamarca. La solución fue desarrollada en el
+marco del Challenge #3 de la asignatura Internet de las Cosas de la Facultad
+de Ingeniería de la Universidad de La Sabana.
 
 
 
- 1. RESUMEN GENERAL                                                        
+OBJETIVO GENERAL DEL PROYECTO
+
+Diseñar e implementar un sistema IoT capaz de medir, analizar y transmitir
+en tiempo real variables ambientales críticas como material particulado,
+gases contaminantes y variables meteorológicas, permitiendo generar alertas
+tempranas locales y remotas para apoyar la toma de decisiones.
 
 
-El proyecto desarrollado consiste en un sistema IoT distribuido para el
-monitoreo de calidad del aire en la región Sabana Centro, utilizando
-sensores ambientales conectados a un ESP32 y una Raspberry Pi 5 como
-Gateway central.
 
-La motivación principal nace debido a los altos índices de contaminación
-atmosférica presentes en Colombia y específicamente en la Sabana de Bogotá,
-donde múltiples estudios han evidenciado riesgos para la salud pública
-relacionados con partículas PM2.5, PM10 y gases contaminantes.
+PROBLEMÁTICA IDENTIFICADA
 
-La solución propuesta permite:
+La contaminación atmosférica se ha convertido en una problemática crítica
+para la salud pública en Colombia y especialmente en zonas cercanas a Bogotá
+y la Sabana Centro.
 
-• Monitoreo ambiental en tiempo real
-• Detección temprana de contaminación
-• Generación automática de alertas
-• Visualización local y remota de datos
-• Integración con inteligencia artificial
-• Escalabilidad mediante arquitectura IoT
+Dentro de los principales riesgos identificados se encuentran:
 
-El sistema implementa una arquitectura moderna basada en:
+• Incremento de enfermedades respiratorias.
+• Aumento de problemas cardiovasculares.
+• Exposición constante a material particulado PM2.5 y PM10.
+• Presencia de gases contaminantes en zonas urbanas.
+• Deterioro de calidad ambiental en zonas industriales.
 
-ESP32 → MQTT → Raspberry Pi → SQLite → Dashboard → Cloud → IA
+Debido a esto, surge la necesidad de implementar soluciones IoT de bajo costo
+que permitan monitoreo ambiental continuo y generación de alertas inteligentes.
 
-Tecnologías principales:
-• ESP32 WROOM-32
-• Raspberry Pi 5
-• MQTT (Mosquitto)
-• SQLite
-• Flask
-• Ubidots
-• Gemini API
-• Wokwi
 
-El objetivo general fue demostrar que es posible construir una solución
-de monitoreo ambiental inteligente de bajo costo, escalable y aplicable
-a entornos reales utilizando tecnologías IoT modernas.
+
+JUSTIFICACIÓN DEL PROYECTO
+
+El proyecto busca aportar una solución tecnológica accesible, escalable y
+de bajo costo que permita:
+
+• Monitorear variables ambientales en tiempo real.
+• Generar alertas “in situ” mediante alarmas físicas.
+• Visualizar datos desde un tablero local y global.
+• Implementar lógica inteligente de análisis ambiental.
+• Facilitar toma de decisiones por autoridades.
+• Aplicar conceptos reales de IoT y sistemas distribuidos.
+
+Además, el sistema cumple los requerimientos establecidos en el documento
+del Challenge #3 relacionados con:
+
+• Uso de ESP32 como sistema embebido.
+• Uso de Raspberry Pi como Gateway IoT.
+• Comunicación mediante protocolo MQTT.
+• Uso de SQLite para almacenamiento local.
+• Visualización local y remota.
+• Integración con Inteligencia Artificial.
+• Uso de alarmas físicas y notificaciones.
+
+
+
+TECNOLOGÍAS UTILIZADAS
+
+Hardware principal:
+
+• ESP32 DevKit V1.
+• Raspberry Pi 5.
+• Sensores ambientales.
+• Buzzer y LED de alerta.
+• Red WiFi WLAN.
+
+Software y servicios:
+
+• Arduino IDE.
+• Python 3.
+• Flask.
+• Mosquitto MQTT Broker.
+• SQLite.
+• FreeRTOS.
+• APIs de Inteligencia Artificial.
+
+
+
+ESTRUCTURA GENERAL DE LA DOCUMENTACIÓN
+
+La documentación técnica fue organizada en diferentes secciones:
+
+1. Resumen general y motivación.
+2. Arquitectura y solución propuesta.
+3. Configuración experimental y resultados.
+4. Autoevaluación del protocolo de pruebas.
+5. Conclusiones y trabajo futuro.
+6. Anexos técnicos y código fuente.
+7. Evidencias de validación y simulación.
+
+
+
+ENFOQUE INGENIERIL DEL PROYECTO
+
+Durante el desarrollo del sistema se aplicaron principios relacionados con:
+
+• Arquitecturas IoT distribuidas.
+• Sistemas embebidos.
+• Redes y protocolos MQTT.
+• Bases de datos locales.
+• Automatización de alertas.
+• Procesamiento concurrente mediante hilos.
+• Integración con Inteligencia Artificial.
+• Validación experimental y análisis de fallos.
+
+El proyecto fue desarrollado considerando restricciones técnicas, económicas,
+temporales y operativas presentes durante el Challenge académico.
