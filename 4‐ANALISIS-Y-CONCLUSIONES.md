@@ -1,60 +1,55 @@
 CONCLUSIONES
 
-• El desarrollo del proyecto permitió comprender de manera práctica los conceptos fundamentales relacionados con arquitecturas IoT, protocolos de comunicación MQTT, administración de servicios Linux y sistemas embebidos utilizando ESP32 y Raspberry Pi 5.
+• El desarrollo del Challenge 3 permitió comprender de manera práctica la complejidad técnica que implica la implementación de arquitecturas IoT distribuidas en entornos reales, especialmente cuando intervienen múltiples dispositivos, protocolos de comunicación y plataformas de monitoreo remoto.
 
-• Durante el proceso se realizó la planeación completa de una solución IoT orientada al monitoreo de calidad del aire, definiendo componentes de hardware, estructura de comunicación, almacenamiento local, integración cloud y posibles mecanismos de alertas inteligentes.
+• Durante el proyecto se realizó el análisis de los requerimientos planteados en el documento guía, así como la planeación de una arquitectura basada en ESP32 y Raspberry Pi 5 orientada al monitoreo de calidad del aire mediante sensores ambientales, comunicación MQTT y procesamiento de información en tiempo real.
 
-• El proyecto permitió fortalecer conocimientos relacionados con:
-  ○ Configuración de redes IoT.
-  ○ Administración Linux por terminal.
-  ○ Configuración de Mosquitto MQTT.
-  ○ Programación en Python y ESP32.
-  ○ Bases de datos SQLite.
-  ○ Comunicación entre dispositivos embebidos.
-  ○ Servicios systemd.
-  ○ Arquitecturas Gateway.
-  ○ Automatización de procesos.
+• A lo largo del desarrollo se lograron avances importantes en la fase de investigación, configuración inicial de servicios y pruebas parciales relacionadas con MQTT, SQLite, Python 3 y ejecución básica de componentes del dashboard Flask. Sin embargo, estos resultados correspondieron únicamente a validaciones parciales de algunos módulos individuales.
 
-• Se diseñó una arquitectura funcional donde el ESP32 actuaría como dispositivo de adquisición de datos ambientales y la Raspberry Pi 5 como Gateway central encargado de procesamiento, almacenamiento y transmisión de información hacia servicios externos.
+• El Challenge NO pudo ser completado en su totalidad. La integración final entre el ESP32, la Raspberry Pi 5, el broker MQTT y los servicios asociados no logró finalizarse correctamente debido a fallos técnicos críticos relacionados principalmente con la pérdida de conectividad del gateway Raspberry Pi 5.
 
-• También se planteó la integración de inteligencia artificial mediante APIs externas con el objetivo de generar recomendaciones automáticas basadas en los niveles de contaminación detectados por los sensores ambientales.
+• Uno de los principales problemas ocurrió durante la fase final de validación, cuando la Raspberry Pi 5 fue desconectada abruptamente de la fuente de alimentación sin ejecutar un apagado seguro del sistema operativo Linux. Posteriormente, el dispositivo presentó pérdida total de conectividad WiFi y fallos persistentes en el acceso remoto mediante SSH.
 
-• A nivel académico, el challenge permitió comprender la importancia de la interoperabilidad entre hardware, software, redes y servicios cloud dentro de soluciones IoT modernas.
+• Como consecuencia de este incidente técnico, no fue posible continuar con la validación integral de los servicios implementados ni completar la comunicación estable entre todos los componentes de la arquitectura IoT propuesta para el challenge.
 
-• Sin embargo, durante la etapa de implementación y validación final se presentaron múltiples inconvenientes técnicos relacionados con la conectividad y estabilidad del entorno de trabajo, especialmente en la Raspberry Pi 5 utilizada como Gateway principal.
+• Durante múltiples intentos de recuperación se evidenciaron errores de conexión relacionados con pérdida de respuesta del host, cambios de direccionamiento IP y ausencia de acceso remoto, situación que afectó directamente el desarrollo de las pruebas finales y la consolidación funcional del sistema.
 
-• El principal problema ocurrió después de una desconexión abrupta de la alimentación eléctrica de la Raspberry Pi sin realizar previamente un apagado seguro mediante terminal Linux, situación que afectó el funcionamiento normal de los servicios de red del sistema operativo.
+• Debido a estas limitaciones, no fue posible demostrar completamente la operación continua del gateway IoT, la automatización de alertas en tiempo real ni la integración total de todos los módulos solicitados en el reto académico.
 
-• Posteriormente, la Raspberry Pi dejó de responder correctamente dentro de la red local, impidiendo el acceso remoto mediante SSH y generando errores constantes de tipo “Connection timed out” durante los intentos de conexión desde los equipos del grupo.
+• A pesar de no completar el challenge, el proyecto permitió adquirir conocimientos importantes relacionados con:
+  
+  ◦ Configuración básica de servicios Linux en entornos headless
+  
+  ◦ Implementación inicial de brokers MQTT con Mosquitto
+  
+  ◦ Comunicación IoT entre dispositivos distribuidos
+  
+  ◦ Manejo de bases de datos SQLite
+  
+  ◦ Desarrollo de scripts en Python para automatización
+  
+  ◦ Uso de Flask para dashboards locales
+  
+  ◦ Gestión de redes y conectividad en Raspberry Pi
+  
+  ◦ Arquitecturas Gateway IoT y Edge Computing
 
-• El equipo realizó distintos procedimientos de diagnóstico y recuperación relacionados con:
-  ○ Verificación de conectividad.
-  ○ Búsqueda de nuevas direcciones IP.
-  ○ Reinicio de servicios de red.
-  ○ Reconfiguración WiFi.
-  ○ Validación de interfaces de red.
-  ○ Pruebas SSH.
-  ○ Revisión de configuración NetworkManager.
+• El proceso también permitió identificar múltiples riesgos técnicos presentes en sistemas IoT reales, especialmente aquellos relacionados con:
+  
+  ◦ Dependencia de la estabilidad de red
+  
+  ◦ Administración de servicios Linux
+  
+  ◦ Gestión energética de dispositivos embebidos
+  
+  ◦ Persistencia de servicios tras reinicios inesperados
+  
+  ◦ Recuperación remota de dispositivos críticos
+  
+  ◦ Integración simultánea de hardware y software
 
-• A pesar de los intentos realizados, no fue posible recuperar completamente la conectividad de la Raspberry Pi dentro del tiempo disponible para la entrega del challenge, lo que impidió ejecutar de forma integral la arquitectura IoT planteada inicialmente.
+• El equipo decidió documentar de manera transparente todas las limitaciones encontradas, los errores presentados y las pruebas realizadas durante el desarrollo, con el objetivo de evidenciar el proceso técnico llevado a cabo y demostrar el análisis realizado frente a los problemas identificados.
 
-• Debido a esta situación, el challenge no pudo completarse funcionalmente en su totalidad ni demostrarse completamente en ambiente real de ejecución.
+• Se concluye que, aunque el sistema no logró finalizarse completamente, el proyecto representó una experiencia importante de aprendizaje práctico sobre el desarrollo de soluciones IoT reales y permitió comprender las dificultades técnicas que pueden surgir durante la implementación de infraestructuras distribuidas de monitoreo inteligente.
 
-• No obstante, el proceso permitió identificar problemáticas reales presentes en entornos IoT relacionados con:
-  ○ Tolerancia a fallos.
-  ○ Dependencia de conectividad.
-  ○ Administración de sistemas Linux.
-  ○ Persistencia de servicios.
-  ○ Recuperación ante errores de infraestructura.
-
-• El incidente evidenció la importancia de implementar mecanismos preventivos en futuros proyectos, tales como:
-  ○ Configuración de IP estática.
-  ○ Reinicio automático de servicios críticos.
-  ○ Protección eléctrica mediante UPS.
-  ○ Backups de configuración.
-  ○ Monitoreo remoto de disponibilidad.
-  ○ Políticas de apagado seguro.
-
-• Aunque no fue posible finalizar completamente el challenge, el trabajo desarrollado permitió adquirir experiencia práctica en el diseño de soluciones IoT y en el análisis técnico de problemas reales de infraestructura y conectividad.
-
-• Finalmente, el proyecto permitió comprender que el desarrollo de sistemas IoT no depende únicamente de la programación de dispositivos, sino también de la estabilidad de red, administración adecuada de hardware y capacidad de diagnóstico frente a fallos inesperados dentro de arquitecturas distribuidas.
+• Finalmente, el proyecto queda registrado como un desarrollo parcialmente funcional, con múltiples componentes investigados y configurados, pero sin lograr el cumplimiento total de todos los requerimientos finales exigidos por el Challenge 3.
