@@ -1,4 +1,4 @@
-## 2.7 Modelo de Negocio — IoT AirGuard
+## Modelo de Negocio — IoT AirGuard
 
 El sistema **AirGuard** fue diseñado no solo como prototipo académico, sino como una solución con potencial real de escalabilidad y comercialización. A continuación se presenta el modelo de negocio estructurado bajo el marco Canvas.
 
