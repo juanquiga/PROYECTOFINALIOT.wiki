@@ -1,6 +1,9 @@
 
  SECCIÓN 1. RESUMEN GENERAL, MOTIVACIÓN, JUSTIFICACIÓN Y ESTRUCTURA       
- DE LA DOCUMENTACIÓN                                                      
+ DE LA DOCUMENTACIÓN       
+
+Juan Quitian
+Nikol Carrillo                                               
 
 
 El presente proyecto corresponde al desarrollo de una solución basada en
@@ -9,7 +12,7 @@ en la región Sabana Centro, Cundinamarca. La solución fue desarrollada en el
 marco del Challenge #3 de la asignatura Internet de las Cosas de la Facultad
 de Ingeniería de la Universidad de La Sabana.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 OBJETIVO GENERAL DEL PROYECTO
 
@@ -18,7 +21,7 @@ en tiempo real variables ambientales críticas como material particulado,
 gases contaminantes y variables meteorológicas, permitiendo generar alertas
 tempranas locales y remotas para apoyar la toma de decisiones.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 PROBLEMÁTICA IDENTIFICADA
 
@@ -37,7 +40,7 @@ Dentro de los principales riesgos identificados se encuentran:
 Debido a esto, surge la necesidad de implementar soluciones IoT de bajo costo
 que permitan monitoreo ambiental continuo y generación de alertas inteligentes.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 JUSTIFICACIÓN DEL PROYECTO
 
@@ -62,7 +65,7 @@ del Challenge #3 relacionados con:
 • Integración con Inteligencia Artificial.
 • Uso de alarmas físicas y notificaciones.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 TECNOLOGÍAS UTILIZADAS
 
@@ -84,7 +87,7 @@ Software y servicios:
 • FreeRTOS.
 • APIs de Inteligencia Artificial.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ESTRUCTURA GENERAL DE LA DOCUMENTACIÓN
 
@@ -98,7 +101,7 @@ La documentación técnica fue organizada en diferentes secciones:
 6. Anexos técnicos y código fuente.
 7. Evidencias de validación y simulación.
 
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ENFOQUE INGENIERIL DEL PROYECTO
 
